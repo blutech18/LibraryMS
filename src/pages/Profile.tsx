@@ -42,13 +42,16 @@ const Profile = () => {
               <CardHeader className="text-center">
                 <div className="flex justify-center mb-4">
                   <Avatar className="h-32 w-32">
-                    <AvatarImage src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400" />
-                    <AvatarFallback className="text-2xl bg-primary text-primary-foreground">JD</AvatarFallback>
+                    <AvatarImage src="/placeholder.svg" alt="Profile avatar" />
+                    <AvatarFallback className="text-2xl bg-primary text-primary-foreground">NP</AvatarFallback>
                   </Avatar>
                 </div>
-                <CardTitle className="text-2xl text-foreground">John Doe</CardTitle>
-                <CardDescription className="text-muted-foreground">john.doe@pcu.edu.ph</CardDescription>
-                <Badge className="mt-2 bg-accent text-accent-foreground">Active Member</Badge>
+                <CardTitle className="text-2xl text-foreground">Nathan Perez</CardTitle>
+                <CardDescription className="text-muted-foreground">nathan.perez@pcu.edu.ph</CardDescription>
+                <div className="mt-3 flex items-center justify-center gap-3 text-sm font-semibold text-foreground">
+                  <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" aria-hidden="true" />
+                  <span>Active now</span>
+                </div>
               </CardHeader>
               <CardContent>
                 <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground">
@@ -92,14 +95,14 @@ const Profile = () => {
                     <Label htmlFor="firstName" className="text-foreground">First Name</Label>
                     <div className="relative">
                       <User className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-                      <Input id="firstName" defaultValue="John" className="pl-10 bg-card border-border" />
+                      <Input id="firstName" defaultValue="Nathan" className="pl-10 bg-card border-border" />
                     </div>
                   </div>
                   <div className="space-y-2">
                     <Label htmlFor="lastName" className="text-foreground">Last Name</Label>
                     <div className="relative">
                       <User className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-                      <Input id="lastName" defaultValue="Doe" className="pl-10 bg-card border-border" />
+                      <Input id="lastName" defaultValue="Perez" className="pl-10 bg-card border-border" />
                     </div>
                   </div>
                 </div>
@@ -108,7 +111,7 @@ const Profile = () => {
                   <Label htmlFor="email" className="text-foreground">Email Address</Label>
                   <div className="relative">
                     <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-                    <Input id="email" type="email" defaultValue="john.doe@pcu.edu.ph" className="pl-10 bg-card border-border" />
+                    <Input id="email" type="email" defaultValue="nathan.perez@pcu.edu.ph" className="pl-10 bg-card border-border" />
                   </div>
                 </div>
 

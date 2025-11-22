@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import ThemeToggle from "@/components/ThemeToggle";
 import { BookOpen } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 
@@ -51,8 +52,9 @@ export const Header = () => {
         </div>
         
         <div className="flex items-center gap-4">
-          <Button className="gradient-hero text-hero-text hover:opacity-90 border-0">
-            Log In
+          <ThemeToggle />
+          <Button asChild className="gradient-hero text-hero-text hover:opacity-90 border-0">
+            <Link to="/login">Switch Role</Link>
           </Button>
         </div>
       </nav>
